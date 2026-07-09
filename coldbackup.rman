@@ -28,7 +28,6 @@ alter database backup controlfile to trace as '/u02/fast_recovery_area/TESTDB/co
 #backup full database
 
         backup as compressed backupset database tag = 'DB_FULL.BKP';
-##        backup as compressed backupset database tag = 'DB_FULL_SIMULATE_CAMS.BKP';
         delete noprompt backup of controlfile tag 'DB_FULL.BKP';
         delete noprompt backup of controlfile tag 'CONTROLFILE.BKP';
         delete noprompt backup of controlfile tag like 'TAG%';
