@@ -15,7 +15,8 @@ fi
 
 #get query output into a variable
 results=$(
-sqlplus -s "HR/$PASSWORD" <<EOF
+sqlplus -s /nolog <<EOF
+CONNECT "HR/$PASSWORD"
 set feedback off
 set verify off
 set heading off
